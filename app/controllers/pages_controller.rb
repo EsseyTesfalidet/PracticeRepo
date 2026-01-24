@@ -1,0 +1,6 @@
+class PagesController < ApplicationController
+  def home
+    @message = "my first ruby code"
+    @calculation = 20 + 26
+  end
+end
