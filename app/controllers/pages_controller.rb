@@ -3,4 +3,10 @@ class PagesController < ApplicationController
     @message = "my first ruby code"
     @calculation = 20 + 26
   end
+
+  def about
+  end
+
+  def contact
+  end
 end
