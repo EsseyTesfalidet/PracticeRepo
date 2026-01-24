@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title><%= content_for(:title) || "Practice Repo" %></title>
+    <title><%= content_for(:title) || "Serenity Hotel" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <%= csrf_meta_tags %>
@@ -24,14 +24,32 @@
   <body>
     <nav>
       <div class="nav-container">
-        <a href="<%= root_path %>" class="nav-logo">Portfolio</a>
+        <a href="<%= root_path %>" class="nav-logo">
+          <img src="https://via.placeholder.com/40x40/FFFFFF/000000?text=SH" alt="Serenity Hotel Logo" class="logo-img">
+          Serenity Hotel
+        </a>
         <ul class="nav-links">
           <li><%= link_to "Home", root_path %></li>
           <li><%= link_to "About", pages_about_path %></li>
           <li><%= link_to "Contact", pages_contact_path %></li>
+          <li><%= link_to "Book Now", new_booking_path %></li>
         </ul>
       </div>
     </nav>
     <%= yield %>
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2026 Serenity Hotel. All rights reserved.</p>
+        <div class="payment-methods">
+          <h4>Accepted Payments</h4>
+          <div class="payment-icons">
+            <span>💳 Visa</span>
+            <span>💳 Mastercard</span>
+            <span>💳 American Express</span>
+            <span>💰 PayPal</span>
+          </div>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

@@ -1,13 +1,52 @@
 <div class="hero">
-  <h1>Hello, I'm [Your Name]</h1>
-  <p>Welcome to my personal portfolio</p>
+  <h1>Welcome to Serenity Hotel</h1>
+  <p>Experience luxury and comfort in the heart of the city</p>
+  <a href="<%= new_booking_path %>" class="cta-button">Book Now</a>
 </div>
 
-<div class="showcase">
-  <div class="card">
-    <h2>Ruby on Rails Project</h2>
-    <p>This is a simple Rails application showcasing basic functionality.</p>
-    <p>Message: <%= @message %></p>
-    <p>Calculation: <%= @calculation %></p>
-  </div>
+<div class="content">
+  <section class="features">
+    <h2>Why Choose Us?</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <img src="/images/luxury-rooms.jpg" alt="Luxury Rooms" class="card-img">
+        <h3>Luxury Rooms</h3>
+        <p>Spacious and elegantly designed rooms with modern amenities.</p>
+      </div>
+      <div class="feature-card">
+        <img src="/images/fine-dining.jpg" alt="Fine Dining" class="card-img">
+        <h3>Fine Dining</h3>
+        <p>Enjoy exquisite cuisine at our on-site restaurant.</p>
+      </div>
+      <div class="feature-card">
+        <img src="/images/spa-wellness.jpg" alt="Spa & Wellness" class="card-img">
+        <h3>Spa & Wellness</h3>
+        <p>Relax and rejuvenate with our spa services.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rooms" id="book">
+    <h2>Our Rooms</h2>
+    <div class="room-grid">
+      <div class="room-card">
+        <img src="/images/standard-room.jpg" alt="Standard Room" class="card-img">
+        <h3>Standard Room</h3>
+        <p>Comfortable room with essential amenities.</p>
+        <p class="price">$100/night</p>
+      </div>
+      <div class="room-card">
+        <img src="/images/deluxe-room.jpg" alt="Deluxe Room" class="card-img">
+        <h3>Deluxe Room</h3>
+        <p>Spacious room with city views.</p>
+        <p class="price">$150/night</p>
+      </div>
+      <div class="room-card">
+        <img src="/images/suite.jpg" alt="Suite" class="card-img">
+        <h3>Suite</h3>
+        <p>Luxury suite with premium services.</p>
+        <p class="price">$250/night</p>
+      </div>
+    </div>
+  </section>
 </div>

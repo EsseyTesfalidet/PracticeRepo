@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  resources :bookings
   get "pages/home"
   get "pages/about"
   get "pages/contact"
@@ -17,5 +18,6 @@ Rails.application.routes.draw do
 end
 
 Rails.application.routes.draw do
+  resources :bookings
   root "pages#home"
 end
